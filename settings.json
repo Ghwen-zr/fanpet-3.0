@@ -1,0 +1,159 @@
+{
+ "cx": 3668,
+ "top": 801,
+ "affection": 2,
+ "scale_percent": 30,
+ "opacity_percent": 40,
+ "always_on_top": true,
+ "click_through": false,
+ "hold_modifier_to_interact": null,
+ "keep_inside_screen": true,
+ "hide_on_pointer_hover": false,
+ "hide_on_pointer_hover_delay_seconds": 0.0,
+ "hide_on_idle": false,
+ "hide_on_idle_delay_seconds": 10.0,
+ "maximum_fps": 60,
+ "play_motion_audio": true,
+ "mirror": false,
+ "jump_bob_px": 6.0,
+ "jump_bob_smooth": 60,
+ "victory_zoom_enabled": true,
+ "victory_zoom_percent": 150,
+ "victory_zoom_in_seconds": 0.25,
+ "victory_zoom_out_seconds": 0.4,
+ "victory_zoom_hold_seconds": 0.0,
+ "victory_zoom_ease": "ease_out",
+ "victory_zoom_smooth": 60,
+ "random_behavior_mode": "motions_and_expressions",
+ "random_behavior_interval_seconds": 30,
+ "random_action_weights": {
+  "hooray": {
+   "enabled": true,
+   "weight": 10.0
+  },
+  "cheer": {
+   "enabled": true,
+   "weight": 4.0
+  },
+  "victory": {
+   "enabled": true,
+   "weight": 3.0
+  },
+  "victory_b": {
+   "enabled": true,
+   "weight": 3.0
+  },
+  "shy": {
+   "enabled": true,
+   "weight": 3.0
+  },
+  "resultB": {
+   "enabled": true,
+   "weight": 10.0
+  },
+  "resultB2": {
+   "enabled": true,
+   "weight": 10.0
+  },
+  "resultC": {
+   "enabled": true,
+   "weight": 10.0
+  },
+  "drink_a1": {
+   "enabled": true,
+   "weight": 2.0
+  },
+  "drink_a2": {
+   "enabled": true,
+   "weight": 2.0
+  },
+  "drink_b1": {
+   "enabled": true,
+   "weight": 2.0
+  },
+  "drink_b2": {
+   "enabled": true,
+   "weight": 2.0
+  },
+  "drink_c1": {
+   "enabled": true,
+   "weight": 2.0
+  },
+  "drink_c2": {
+   "enabled": true,
+   "weight": 2.0
+  },
+  "fidget": {
+   "enabled": true,
+   "weight": 2.0
+  },
+  "sip": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "lean": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "vomit_03": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "vomit_04": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "vomit_05": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "vomit_06": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "propose_a": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "propose_b": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "propose_c": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "respond_a": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "respond_b": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "respond_c": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "bow": {
+   "enabled": true,
+   "weight": 1.0
+  },
+  "shuffle_b": {
+   "enabled": true,
+   "weight": 1.0
+  }
+ },
+ "idle_switch_min_seconds": 28,
+ "idle_switch_max_seconds": 60,
+ "idle_weight_collection": 3.0,
+ "idle_weight_egg": 0.35,
+ "remember_last_expression": false,
+ "toggle_repeated_expression": false,
+ "last_expression": "",
+ "talk_enabled": true,
+ "autostart": false,
+ "auto_hide_fullscreen": true,
+ "show_tray_icon": true,
+ "enable_shortcuts": true
+}
